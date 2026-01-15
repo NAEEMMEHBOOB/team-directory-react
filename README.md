@@ -29,19 +29,12 @@ Users can search employees by first or last name and view their roles in a clean
 
 ---
 
-
-team-directory/
-│
-├── src/
-│ ├── App.jsx
-│ ├── App.css
-│ └── main.jsx
-│
-├── public/
-├── index.html
-├── package.json
-└── README.md
-
+team-driectory/src/App.jsx
+team-driectory/src/App.css
+team-driectory/src/main.jsx
+team-driectory/public/index.html
+team-driectory/public/package.json
+team-driectory/public/README.md
 
 http://localhost:8888/lucee/admin/index.cfm](http://localhost:8888/api/Employee.cfc?method=getEmployees&returnformat=json)
 
